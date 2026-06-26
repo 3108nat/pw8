@@ -1,0 +1,223 @@
+:root{
+
+    --laranja:#ff4d15;
+    --azul:#bdeff7;
+    --cinza:#555;
+    --branco:#fff;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:var(--azul);
+    background-image:url("../assets/background.png");
+
+}
+
+/* HEADER */
+
+header{
+
+    width:90%;
+    margin:auto;
+    margin-top:15px;
+
+    background:var(--laranja);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px;
+
+}
+
+.logo img{
+
+    height:40px;
+
+}
+
+nav{
+
+    display:flex;
+    gap:30px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+
+}
+
+.menu{
+
+    display:flex;
+    gap:20px;
+
+}
+
+.menu a{
+
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+
+}
+
+/* CONTEÚDO */
+
+.container{
+
+    width:90%;
+    margin:20px auto;
+
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:20px;
+
+}
+
+/* PRODUTOS */
+
+.produtos{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+.card{
+
+    background:white;
+    padding:10px;
+
+}
+
+.card img{
+
+    width:100%;
+
+}
+
+.card h2{
+
+    margin-top:10px;
+    color:#444;
+    font-size:20px;
+
+}
+
+.card p{
+
+    margin:10px 0;
+    color:#777;
+    font-size:14px;
+
+}
+
+.card button{
+
+    background:var(--laranja);
+
+    color:white;
+
+    border:none;
+
+    padding:10px 15px;
+
+    cursor:pointer;
+
+}
+
+/* SIDEBAR */
+
+aside{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+aside h2{
+
+    background:white;
+    padding:10px;
+
+}
+
+.tutorial{
+
+    background:white;
+
+    display:flex;
+    gap:10px;
+
+    padding:10px;
+
+    align-items:center;
+
+}
+
+.tutorial img{
+
+    width:90px;
+
+}
+
+.publicidade{
+
+    width:100%;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.produtos{
+
+grid-template-columns:1fr;
+
+}
+
+header{
+
+flex-direction:column;
+gap:20px;
+
+}
+
+nav{
+
+flex-direction:column;
+
+}
+
+.menu{
+
+flex-direction:column;
+
+}
+
+}

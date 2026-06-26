@@ -1,0 +1,115 @@
+
+
+.cadastro{
+
+    width:420px;
+
+    margin:50px auto;
+
+}
+
+.cadastro h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#444;
+
+}
+
+.cadastro form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.cadastro label{
+
+    color:#444;
+
+    font-weight:bold;
+
+}
+
+.cadastro input[type=text],
+.cadastro input[type=email],
+.cadastro input[type=password],
+.cadastro select,
+.cadastro textarea{
+
+    padding:10px;
+
+    border:1px solid #bbb;
+
+    font-size:15px;
+
+}
+
+.grupo{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.grupo label{
+
+    font-weight:normal;
+
+}
+
+.termos{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-weight:normal;
+
+}
+
+.botoes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:10px;
+
+}
+
+.botoes button{
+
+    background:#008cc9;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 30px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.botoes button:hover{
+
+    background:#006fa3;
+
+}
